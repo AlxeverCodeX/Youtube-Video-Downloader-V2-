@@ -1,0 +1,6 @@
+Metadata-Version: 2.4
+Name: yt-downloader
+Version: 0.1.0
+Summary: A simple CLI to download YouTube videos in various formats.
+Requires-Python: >=3.9
+Requires-Dist: yt-dlp>=2024.1.1

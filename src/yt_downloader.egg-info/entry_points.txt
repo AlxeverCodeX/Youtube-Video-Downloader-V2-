@@ -1,0 +1,2 @@
+[console_scripts]
+ytdl = yt_downloader.cli:main
