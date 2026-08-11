@@ -1,5 +1,13 @@
 # yt-downloader
 
+> This is a rewrite of my earlier
+> [Youtube-Video-Downloader](https://github.com/AlxeverCodeX/Youtube-Video-Downloader)
+> (a Streamlit web app). That version worked for basic downloads but had no
+> handling for YouTube's sign-in/bot-check walls. This rewrite moves to a
+> proper installable CLI package, adds cookie-based authentication, quality
+> selection, and typed error handling. See [CHANGELOG.md](./CHANGELOG.md)
+> for the full list of changes.
+
 A simple CLI to download YouTube videos to local storage, in whatever format
 and quality you need. Built as a thin, well-organized wrapper around
 [yt-dlp](https://github.com/yt-dlp/yt-dlp).
