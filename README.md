@@ -55,6 +55,31 @@ python -m yt_downloader.cli --help
 Everything below works the same either way — just swap `ytdl` for
 `python -m yt_downloader.cli`.
 
+
+### Troubleshooting the install
+ 
+**`ModuleNotFoundError: No module named 'yt_downloader'`**
+ 
+This means Python can't find the package from wherever your terminal
+currently is. Two fixes:
+ 
+1. **Quick fix — run it from inside `src/`.** Python automatically looks
+   in the current folder for modules, so if you `cd` into `src/` first,
+   it'll find `yt_downloader/` directly without needing an install:
+```bash
+   cd yt-downloader/src
+   python -m yt_downloader.cli "URL" --out ~/Desktop --quality 720p --cookies-from-browser firefox
+```
+2. **Proper fix — reinstall from the project root** so you can run the
+   command from anywhere, not just from inside `src/`:
+```bash
+   cd yt-downloader
+   python -m pip install -e . --force-reinstall --no-deps
+```
+   Then confirm it's registered: `python -m pip show yt-downloader`
+ 
+
+
 ## Usage
 
 ```bash
